@@ -6,3 +6,4 @@ Feature: Autenticacion de usuario
     When ingreso el usuario "dchalar" y la contrasena "Acueducto2025*"
     And hago clic en el boton de iniciar sesion
     Then la autenticacion es exitosa
+    And selecciona un rol del desplegable
